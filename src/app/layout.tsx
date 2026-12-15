@@ -36,6 +36,7 @@ export default function RootLayout({
             `,
           }}
         />
+        <meta name="baidu-site-verification" content="codeva-Npu6pxIVUn" />
         <script defer src="https://umami.aixmb.cn/script.js" data-website-id="88a52d9c-3013-4a9b-bd41-bfd724b71faa"></script>
       </head>
       <body className="min-h-screen bg-background text-foreground antialiased">
