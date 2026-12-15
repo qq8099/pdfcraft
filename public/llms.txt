@@ -1,0 +1,4 @@
+# PDFCraft PDF 工具箱
+> 免费在线 PDF 工具，支持 PDF 合并、拆分、压缩、旋转、加水印、提取页面和图片转 PDF。
+- 首页: https://pdf.kixtools.com/
+- 站点地图: https://pdf.kixtools.com/sitemap.xml
